@@ -1,0 +1,1 @@
+This is the Wiki of CoreIDE where you can learn how to use it!
